@@ -12,6 +12,8 @@ SHUTIL_FUNCS = {
     "الحجم_البشري": "shutil.disk_usage",
     "أمر_النظام": "shutil.which",
     "انسخ_البيانات": "shutil.copyfileobj",
+    "ابحث_في_المسار": "shutil.which",
+    "انسخ_ملف_كامل": "shutil.copy2",
 }
 
 SHUTIL_PATTERN = r"(?<![\w.\u0600-\u06FF])(" + "|".join(sorted(SHUTIL_FUNCS.keys(), key=len, reverse=True)) + r")\s*\("
